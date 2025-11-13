@@ -23,7 +23,7 @@ const theme = createTheme({
   // Customize the theme here if needed
   palette: {
     background: {
-      paper: '#007BFF',  // Ensure the paper color is defined
+      paper: '#f9f9f9',  // Ensure the paper color is defined
     },
   },
 });
@@ -60,3 +60,4 @@ export default class App extends Component {
     );
   }
 }
+
